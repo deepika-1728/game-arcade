@@ -18,18 +18,4 @@ Open `index.html` in a modern browser. Google Fonts are loaded online; the games
 
 ## Creator
 Deepika
-git init
-git config user.name "deepika-1728"
-git add .
-git commit -m "game project upload"
-git branch -M main
-git remote remove origin
-git remote add origin https://github.com/deepika-1728/Calculator.git
-git push -u origin main --forcegit init
-git config user.name "deepika-1728"
-git add .
-git commit -m "Calculator project upload"
-git branch -M main
-git remote remove origin
-git remote add origin https://github.com/deepika-1728/Calculator.git
-git push -u origin main --force
+
